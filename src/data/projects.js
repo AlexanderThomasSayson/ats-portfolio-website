@@ -9,7 +9,7 @@ export const projects = [
     mockup: "/images/mockups/CK.webp",
     heroMockup: "/images/mockups/CK.webp",
     logo: "/images/ck-logo.png",
-    technologies: ["Java", "AWS"],
+    technologies: ["Java Springboot", "AWS", "Azure", "Terraform", "Rabbit MQ", "Redis" ,"ETL", "Redshift", "Liquibase", "ContentStack", "Java Swing", "Java Web Fx", "Angular", "Grafana"],
     problem:
       "The LIFT Platform is a legacy system that cashiers and customers rely on every day at Circle K. Because it sits at the point of sale, the screens people use must stay dependable while the business keeps asking for new capabilities, which makes every change to a long-lived codebase a careful one.",
     solution:
